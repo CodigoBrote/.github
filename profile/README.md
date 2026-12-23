@@ -19,7 +19,7 @@ El curso completo tendrá 24 guías en seis etapas: primeros pasos con agentes, 
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | 01 · ¿Qué es un agente de IA?         | Le pides una sala a un asistente y contesta que ya está reservada. Falta ver si es cierto.                                          |
 | 02 · De un problema a un plan         | Dos talleres quieren la misma sala a la misma hora. Encuéntralos y escribe un informe que no deje dudas.                            |
-| 03 · Antes de darle permiso           | El asistente encontró el cruce y se ofrece a borrar un taller. ¿Hasta dónde lo dejas llegar?                                        |
+| 03 · Antes de darle permiso           | El asistente encontró dos talleres en la misma sala y se ofrece a borrar uno. ¿Hasta dónde lo dejas llegar?                         |
 | 04 · Tu primera experiencia con Goose | Goose es un agente que se instala en la computadora. Pídele el informe de los talleres, o revisa uno ya escrito, y mira si acierta. |
 
 ## Cómo es una guía
