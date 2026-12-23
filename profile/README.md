@@ -5,46 +5,41 @@
   </picture>
 </p>
 
-<p align="center"><strong>Cursos gratis para aprender a usar agentes de IA y a revisar lo que hacen.</strong><br>En guías cortas y sin cuenta: tu avance queda en tu navegador.</p>
+<p align="center"><strong>Cursos gratis para aprender a usar agentes de IA y a revisar lo que hacen.</strong><br>En guías cortas, sin crear una cuenta y sin saber programar.</p>
 
-Código Brote es una institución educativa independiente de Maldonado, Uruguay, que imparte cursos gratis para adolescentes y jóvenes. Cada guía parte de un caso con datos ficticios, explica qué pasa y propone tres actividades para practicar, con pistas y con la respuesta a mano.
-
-## Cómo es una guía
-
-- **Un caso para empezar.** Una reserva, una agenda, un informe: situaciones con datos ficticios.
-- **Tres actividades.** Con pistas y con la respuesta a mano. Puedes probar las veces que quieras.
-- **Le sale la hoja.** Cada guía es una celda del logo. Cuando resuelves sus actividades, la hoja termina de crecer.
+Código Brote es una institución educativa independiente de Maldonado, Uruguay. Se creó para acercar la programación y la inteligencia artificial a adolescentes y jóvenes, sin que el acceso dependa de la situación económica de su familia ni del lugar donde nacieron. Los cursos son en español y complementan la educación formal, no la reemplazan.
 
 ## El curso de agentes de IA
 
-Seis etapas de cuatro guías: primeros pasos con agentes, cómo dar instrucciones, resolución de problemas, herramientas y sistemas de agentes, lectura y escritura de código, y un proyecto propio.
+Es el primero. Un agente es un asistente que, además de contestar, hace cosas por ti, como reservar una sala. Por eso conviene saber revisar lo que hizo.
 
-Están escritas las cuatro guías de la primera etapa. Las demás dicen «Sin escribir» hasta que lo estén.
+El curso completo tendrá 24 guías en seis etapas: primeros pasos con agentes, cómo dar instrucciones, resolución de problemas, herramientas y sistemas de agentes, lectura y escritura de código, y un proyecto propio. Ya están escritas las cuatro de la primera etapa.
 
-| Guía | Título                           |
-| ---- | -------------------------------- |
-| 01   | ¿Qué es un agente de IA?         |
-| 02   | De un problema a un plan         |
-| 03   | Antes de darle permiso           |
-| 04   | Tu primera experiencia con Goose |
+| Guía                                  | De qué trata                                                                                                                        |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 01 · ¿Qué es un agente de IA?         | Le pides una sala a un asistente y contesta que ya está reservada. Falta ver si es cierto.                                          |
+| 02 · De un problema a un plan         | Dos talleres quieren la misma sala a la misma hora. Encuéntralos y escribe un informe que no deje dudas.                            |
+| 03 · Antes de darle permiso           | El asistente encontró el cruce y se ofrece a borrar un taller. ¿Hasta dónde lo dejas llegar?                                        |
+| 04 · Tu primera experiencia con Goose | Goose es un agente que se instala en la computadora. Pídele el informe de los talleres, o revisa uno ya escrito, y mira si acierta. |
 
-## Cómo trabajamos
+## Cómo es una guía
 
-- **Sin cuenta y sin datos reales.** Practicas con datos ficticios y tu avance no sale de tu navegador.
-- **Fuentes a la vista.** Cada guía dice de dónde sale lo que explica, con enlaces y fechas.
-- **Con teclado y sin JavaScript.** Todo el sitio se usa con teclado y se lee sin JavaScript. El texto puede crecer hasta el 400 %.
-- **Estándares abiertos.** Nos interesan las herramientas y los protocolos abiertos, como Model Context Protocol (MCP), del ecosistema de la Agentic AI Foundation (AAIF).
+Te toca un problema y lo resuelves por partes, en pocos pasos y tres actividades. Si algo no te sale, hay pistas. Y si con las pistas tampoco, puedes ver la respuesta. Cada guía es una celda del logo, y con las tres actividades resueltas le sale la hoja entera.
+
+La escuela, los talleres y las reservas que aparecen son inventados. Tu progreso y tus respuestas se guardan en tu navegador, y los puedes borrar cuando quieras. Al final de cada guía están las fuentes, con la fecha de consulta, y la lista de cambios.
+
+El sitio se usa también con el teclado y se puede leer sin JavaScript. Nos interesan las herramientas y los protocolos abiertos, como Model Context Protocol (MCP), del ecosistema de la Agentic AI Foundation (AAIF).
 
 ## Estado
 
-El sitio y los cursos están en desarrollo, y se escriben en un repositorio privado de esta organización. Todavía no hay un canal público para recibir propuestas: cuando lo haya, lo vamos a contar acá.
+El sitio y los cursos están en desarrollo, en un repositorio privado de esta organización. Las guías todavía no se probaron con estudiantes, y tampoco hay un lugar público para recibir propuestas.
 
 ## In English
 
-Código Brote is an independent educational institution from Maldonado, Uruguay. It teaches free courses for teenagers and young people, in short guides: how to use AI agents and how to check what they do. Each guide starts from a case with fictional data and offers three activities with hints and answers. No account needed: your progress stays in your browser.
+Código Brote is an independent educational institution from Maldonado, Uruguay. It was created to bring programming and artificial intelligence to teenagers and young people, whatever their family can afford and wherever they were born. Its courses are free and in Spanish. The first one is about using AI agents and checking what they really did. Nobody needs an account, and your progress stays in your browser.
 
 ---
 
 <p align="center">Fundado por <strong>Sebastián Berrueta</strong> · Maldonado, Uruguay 🇺🇾<br><a href="mailto:contacto@berrueta.uy">Contacto</a> · <a href="https://github.com/CodigoBrote">Organización en GitHub</a></p>
 
-<p align="center"><sub>Institución educativa independiente. El sitio y los cursos están en desarrollo.<br>Sin afiliación o reconocimiento institucional oficial de AAIF.</sub></p>
+<p align="center"><sub>Sin afiliación o reconocimiento institucional oficial de AAIF.</sub></p>
